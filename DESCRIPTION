@@ -16,6 +16,7 @@ Imports: utils , grDevices , stats , grid , graphics , httr , plyr ,
         tidyverse , gridExtra , ggpubr , curl, networkD3, stringr ,
         qdapRegex , htmlwidgets , alakazam, gprofiler2,
         progress, ggsci
+Suggests: testthat (>= 3.1.5)
 URL: https://github.com/Proteomicslab57357/UniprotR
 BugReports: https://github.com/Proteomicslab57357/UniprotR/issues
 NeedsCompilation: no
