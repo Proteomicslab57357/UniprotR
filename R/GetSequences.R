@@ -32,7 +32,7 @@ GetSequences <- function(ProteinAccList, directorypath = NULL){
   message("Please wait we are processing your accessions ...")
   pb <- progress::progress_bar$new(total = length(ProteinAccList))
   # Sequences information to be collected
-  columns <- c("cc_alternative_products,ft_var_seq,error_gmodel_pred,fragment,organelle,length,mass,cc_mass_spectrometry,ft_variant,ft_non_cons,ft_non_std,ft_non_ter,cc_polymorphism,cc_rna_editing,sequence,cc_sequence_caution,ft_conflict,ft_unsure,sequence_version")
+  columns <- c("cc_alternative_products,ft_var_seq,cc_sc_epred,fragment,encoded_in,length,mass,cc_mass_spectrometry,ft_variant,ft_non_cons,ft_non_std,ft_non_ter,cc_polymorphism,cc_rna_editing,sequence,cc_sequence_caution,ft_conflict,ft_unsure,sequence_version")
   baseUrl <- "https://rest.uniprot.org/uniprotkb/search?query=accession:"
   ProteinInfoParsed_total = data.frame()
   for (ProteinAcc in ProteinAccList)
